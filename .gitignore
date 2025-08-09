@@ -1,0 +1,5 @@
+__pycache__
+command.ini
+dist/
+build/
+build/Entance/
